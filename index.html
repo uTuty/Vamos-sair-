@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Convite Especial 😏</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f7;
+    text-align: center;
+    padding: 50px;
+    overflow: hidden;
+  }
+  h1 {
+    color: #d6336c;
+  }
+  p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #333;
+  }
+  button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s ease;
+    position: relative;
+  }
+  #yesButton {
+    background-color: #ff4d6d;
+    color: white;
+  }
+  #noButton {
+    background-color: #ccc;
+    color: black;
+    position: absolute;
+    left: 50%;
+    top: 60%;
+    transform: translate(-50%, -50%);
+  }
+</style>
+</head>
+<body>
+
+<h1>Convite Oficial para um Rolê Cientificamente Comprovado</h1>
+<p>Meli, depois de uma pesquisa intensiva e altamente profissional, cheguei a um resultado irrefutável:<br>
+- 99% de chances de risadas<br>
+- 95% de chances de pipoca desaparecendo misteriosamente<br>
+- 90% de chances de você gostar do filme<br>
+- 98% de chances de abraços e beijinhos 💕<br>
+- e 100% de chances de eu querer repetir.<br><br>
+Então… que tal uma sessão de cinema em casa nesse fim de semana?<br>
+Com direito a pipoca, vinho e a opção de vir mais cedo pra gente aproveitar ainda mais o tempo juntos 😏🍿🍷</p>
+
+<button id="yesButton" onclick="alert('Perfeito! Vou preparar a sessão 💖')">Sim!</button>
+<button id="noButton">Não 😜</button>
+
+<script>
+const noButton = document.getElementById('noButton');
+
+noButton.addEventListener('mouseenter', () => {
+  let x = Math.random() * (window.innerWidth - noButton.offsetWidth);
+  let y = Math.random() * (window.innerHeight - noButton.offsetHeight);
+  noButton.style.left = x + 'px';
+  noButton.style.top = y + 'px';
+
+  // efeito extra: muda cor e tamanho
+  noButton.style.backgroundColor = `hsl(${Math.random()*360}, 70%, 80%)`;
+  noButton.style.transform = `translate(-50%, -50%) scale(${1 + Math.random() * 0.5})`;
+});
+</script>
+
+</body>
+</html>
